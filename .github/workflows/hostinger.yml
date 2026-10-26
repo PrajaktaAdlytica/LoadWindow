@@ -1,0 +1,43 @@
+name: Build Hostinger website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hostinger-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node --test tests/*.test.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LoadWindow-Hostinger-public_html
+          path: dist/client/
+          include-hidden-files: true
+      - name: Check out compiled website branch
+        uses: actions/checkout@v4
+        with:
+          ref: hostinger
+          path: deploy
+      - name: Publish compiled website
+        run: |
+          rsync -a --delete --exclude='.git' dist/client/ deploy/
+          cd deploy
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Build website from ${GITHUB_SHA}"
+            git push origin HEAD:hostinger
+          fi

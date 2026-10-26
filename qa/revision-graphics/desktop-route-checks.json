@@ -1,0 +1,93 @@
+[
+  {
+    "figures": 1,
+    "heading": "One question\nat a time.",
+    "overflow": 0,
+    "route": "/products",
+    "width": 1440
+  },
+  {
+    "figures": 2,
+    "heading": "Know what sits behind the load.",
+    "overflow": 0,
+    "route": "/products/compute-desk",
+    "width": 1440
+  },
+  {
+    "figures": 2,
+    "heading": "Define what must stay protected.",
+    "overflow": 0,
+    "route": "/products/compute-review",
+    "width": 1440
+  },
+  {
+    "figures": 2,
+    "heading": "Test the proposal against the limits.",
+    "overflow": 0,
+    "route": "/products/compute-proof",
+    "width": 1440
+  },
+  {
+    "figures": 2,
+    "heading": "Keep authority with the operator.",
+    "overflow": 0,
+    "route": "/products/compute-signal",
+    "width": 1440
+  },
+  {
+    "figures": 2,
+    "heading": "Leave a decision you can explain.",
+    "overflow": 0,
+    "route": "/products/compute-report",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "A shared case.\nA clear boundary.",
+    "overflow": 0,
+    "route": "/platform",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "One event.\nDistinct owners.",
+    "overflow": 0,
+    "route": "/solutions",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "Five offers.\nFive distinct scopes.",
+    "overflow": 0,
+    "route": "/pricing",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "Define failure.\nBefore the test.",
+    "overflow": 0,
+    "route": "/evaluation",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "The boundary\nis part of the design.",
+    "overflow": 0,
+    "route": "/trust",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "Follow the source.\nExamine the claim.",
+    "overflow": 0,
+    "route": "/resources",
+    "width": 1440
+  },
+  {
+    "figures": 1,
+    "heading": "Flexibility deserves\na clearer window.",
+    "overflow": 0,
+    "route": "/company",
+    "width": 1440
+  }
+]

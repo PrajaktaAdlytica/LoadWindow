@@ -1,0 +1,380 @@
+[
+  {
+    "broken": [],
+    "h1": "A shared case.A clear boundary.",
+    "overflow": false,
+    "route": "/platform",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "One event.Distinct owners.",
+    "overflow": false,
+    "route": "/solutions",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Five offers.Five distinct scopes.",
+    "overflow": false,
+    "route": "/pricing",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Follow the source.Examine the claim.",
+    "overflow": false,
+    "route": "/resources",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Flexibility deservesa clearer window.",
+    "overflow": false,
+    "route": "/company",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Welcometo the window.",
+    "overflow": false,
+    "route": "/sign-in",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Start withone question.",
+    "overflow": false,
+    "route": "/pilot",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Every event has a context.",
+    "overflow": false,
+    "route": "/demo",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "The reserve limit holds.",
+    "overflow": false,
+    "route": "/demo/cases/LW-DEMO-004",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Know what sits behind the load.",
+    "overflow": false,
+    "route": "/products/compute-desk",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Define what must stay protected.",
+    "overflow": false,
+    "route": "/products/compute-review",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Test the proposal against the limits.",
+    "overflow": false,
+    "route": "/products/compute-proof",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Keep authority with the operator.",
+    "overflow": false,
+    "route": "/products/compute-signal",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Leave a decision you can explain.",
+    "overflow": false,
+    "route": "/products/compute-report",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Define failure.Before the test.",
+    "overflow": false,
+    "route": "/evaluation",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "The boundaryis part of the design.",
+    "overflow": false,
+    "route": "/trust",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Open aconversation.",
+    "overflow": false,
+    "route": "/contact",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "A decisionwith its context.",
+    "overflow": false,
+    "route": "/resources/evidence-packet",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Know the source.Know the permission.",
+    "overflow": false,
+    "route": "/data-readiness",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "See the case.Meet the boundary.",
+    "overflow": false,
+    "route": "/request-demo",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "An active category.Open questions.",
+    "overflow": false,
+    "route": "/resources/research-notes",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Privacy",
+    "overflow": false,
+    "route": "/legal/privacy",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Terms of use",
+    "overflow": false,
+    "route": "/legal/terms",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "A windowof possibility.",
+    "overflow": false,
+    "route": "/",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "A shared case.A clear boundary.",
+    "overflow": false,
+    "route": "/platform",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "One event.Distinct owners.",
+    "overflow": false,
+    "route": "/solutions",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Five offers.Five distinct scopes.",
+    "overflow": false,
+    "route": "/pricing",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Follow the source.Examine the claim.",
+    "overflow": false,
+    "route": "/resources",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Flexibility deservesa clearer window.",
+    "overflow": false,
+    "route": "/company",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Welcometo the window.",
+    "overflow": false,
+    "route": "/sign-in",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Start withone question.",
+    "overflow": false,
+    "route": "/pilot",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Every event has a context.",
+    "overflow": false,
+    "route": "/demo",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "The reserve limit holds.",
+    "overflow": false,
+    "route": "/demo/cases/LW-DEMO-004",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Know what sits behind the load.",
+    "overflow": false,
+    "route": "/products/compute-desk",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Define what must stay protected.",
+    "overflow": false,
+    "route": "/products/compute-review",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Test the proposal against the limits.",
+    "overflow": false,
+    "route": "/products/compute-proof",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Keep authority with the operator.",
+    "overflow": false,
+    "route": "/products/compute-signal",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Leave a decision you can explain.",
+    "overflow": false,
+    "route": "/products/compute-report",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Define failure.Before the test.",
+    "overflow": false,
+    "route": "/evaluation",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "The boundaryis part of the design.",
+    "overflow": false,
+    "route": "/trust",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Open aconversation.",
+    "overflow": false,
+    "route": "/contact",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "A decisionwith its context.",
+    "overflow": false,
+    "route": "/resources/evidence-packet",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Know the source.Know the permission.",
+    "overflow": false,
+    "route": "/data-readiness",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "See the case.Meet the boundary.",
+    "overflow": false,
+    "route": "/request-demo",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "An active category.Open questions.",
+    "overflow": false,
+    "route": "/resources/research-notes",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Privacy",
+    "overflow": false,
+    "route": "/legal/privacy",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "Terms of use",
+    "overflow": false,
+    "route": "/legal/terms",
+    "width": 390
+  },
+  {
+    "broken": [],
+    "h1": "One questionat a time.",
+    "overflow": false,
+    "route": "/products",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Before thefirst tabletop.",
+    "overflow": false,
+    "route": "/resources/tabletop-checklist",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Every event has a context.",
+    "overflow": false,
+    "route": "/demo/cases",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "A decision you can explain.",
+    "overflow": false,
+    "route": "/demo/packet/LW-DEMO-004",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Ownership before action.",
+    "overflow": false,
+    "route": "/demo/pilot-record",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Case not found.",
+    "overflow": false,
+    "route": "/demo/cases/UNKNOWN",
+    "width": 1440
+  },
+  {
+    "broken": [],
+    "h1": "Let’s get backto the story.",
+    "overflow": false,
+    "route": "/not-a-page",
+    "width": 1440
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "level": "error",
+    "message": "NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\n    at insertOrAppendPlacementNode (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9714:50)\n    at insertOrAppendPlacementNode (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9716:16)\n    at commitPlacement (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9745:13)\n    at runWithFiberInDEV (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:997:72)\n    at commitReconciliationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10772:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10406:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10405:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10746:13)",
+    "timestamp": "2026-10-26T07:50:52.695Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "warn",
+    "message": "%s\n\n%s\n An error occurred in the <StoryRail> component. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.",
+    "timestamp": "2026-10-26T07:50:52.695Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "error",
+    "message": "NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\n    at insertOrAppendPlacementNode (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9714:50)\n    at commitPlacement (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9745:13)\n    at runWithFiberInDEV (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:997:72)\n    at commitReconciliationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10772:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10548:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10405:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10746:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)",
+    "timestamp": "2026-10-26T07:50:52.696Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "warn",
+    "message": "%s\n\n%s\n An error occurred in the <section> component. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.",
+    "timestamp": "2026-10-26T07:50:52.696Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "error",
+    "message": "NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\n    at insertOrAppendPlacementNode (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9714:50)\n    at insertOrAppendPlacementNode (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9716:16)\n    at commitPlacement (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:9745:13)\n    at runWithFiberInDEV (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:997:72)\n    at commitReconciliationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10772:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10406:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10405:13)\n    at recursivelyTraverseMutationEffects (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10396:13)\n    at commitMutationEffectsOnFiber (http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509:10746:13)",
+    "timestamp": "2026-10-26T07:50:52.696Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "warn",
+    "message": "%s\n\n%s\n An error occurred in the <BoundaryStrip> component. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.",
+    "timestamp": "2026-10-26T07:50:52.696Z",
+    "url": "http://localhost:4187/node_modules/.vite/deps/react-dom_client.js?v=c7fde509"
+  },
+  {
+    "level": "error",
+    "message": "[vite] Failed to reload /src/styles.css. This could be due to syntax errors or importing non-existent modules. (see errors above)",
+    "timestamp": "2026-10-26T07:52:37.983Z",
+    "url": "http://localhost:4187/@vite/client"
+  }
+]

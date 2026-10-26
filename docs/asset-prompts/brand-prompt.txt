@@ -1,0 +1,6 @@
+Use case: logo-brand
+Asset type: transparent brand-mark asset for the LoadWindow concept website.
+Primary request: Create a minimal original flat brand mark: exactly two opposing open square vertical brackets, [ and ], forming a window aperture with generous clear negative space between them. Each bracket is a simple geometric line with a vertical stem and short top/bottom horizontal returns pointed inward. Equal uniform stroke width, sharp square corners, no curves. Near-black graphite #171A19.
+Reference: the top-left bracket symbol in the supplied approved LoadWindow storyboard establishes the geometry. Produce only the bracket mark, without the LoadWindow wordmark or any surrounding website content.
+Composition: square 512x512-style transparent canvas. The paired bracket mark centered, occupying approximately 75% of canvas width and75%height; balanced large aperture in the center. Flat clean vector-like edges, no texture.
+Constraints: genuine transparent background, no words, no text, no 3D, no shadows, no gradients, no outline around the entire pair, no other symbol, no UI. Only two black bracket forms, solid fill.
