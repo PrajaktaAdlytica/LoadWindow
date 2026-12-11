@@ -228,6 +228,7 @@ export function Footer() {
           <h4>Company</h4>
           {[
             ["About LoadWindow", "/company"],
+            ["Team", "/team/"],
             ["Contact", "/contact"],
             ["Research notes", "/resources/research-notes"],
             ["Privacy", "/legal/privacy"],

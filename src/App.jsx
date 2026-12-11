@@ -23,6 +23,8 @@ import "@fontsource/instrument-serif/400.css";
 import "@fontsource/instrument-serif/400-italic.css";
 import "@fontsource-variable/dm-sans";
 // The keyed owner unmounts before its DOM children, reverting GSAP pin wrappers first.
+import { Team } from "./Team";
+
 function MotionPage({ paused, children }) {
   useMotion(paused);
   return children;
@@ -55,6 +57,7 @@ function Site() {
             <Route path="/trust" element={<Trust />} />
             <Route path="/data-readiness" element={<DataReadiness />} />
             <Route path="/company" element={<Company />} />
+            <Route path="/team" element={<Team standalone />} />
             <Route path="/resources" element={<Resources />} />
             <Route path="/resources/:slug" element={<Resources />} />
             <Route path="/pilot" element={<Intake />} />

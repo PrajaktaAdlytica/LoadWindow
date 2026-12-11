@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import { Intro } from "./components/Intro";
 import {
   DecisionStory,
@@ -550,6 +551,7 @@ export function Home({ paused = false }) {
         </div>
       </section>
       <FAQ />
+      <Team />
       <FinalCTA />
     </>
   );
